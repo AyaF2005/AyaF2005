@@ -1,14 +1,13 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:2563EB&height=190&section=header&text=Aya%20Fares&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=Computer%20Systems%20Engineering%20%C2%B7%20Birzeit%20University&descSize=17&descAlignY=58" alt="Aya Fares, Computer Systems Engineering, Birzeit University" width="100%" />
+  <img src="./assets/header.svg" alt="Aya Fares, Computer Systems Engineering at Birzeit University. My name in binary flows as a digital signal into a chip." width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=8B5CF6&center=true&vCenter=true&width=640&lines=AI+%E2%80%A2+Embedded+Systems+%E2%80%A2+Digital+Design;AI+Software+Engineer+intern+%40+ASAL+Technologies;From+LLM+apps+to+microcontrollers" alt="AI, embedded systems and digital design" />
-</p>
+<p align="center"><sub>↑ that waveform is my name in 8-bit ASCII: <code>0x41 0x59 0x41</code> → <b>A Y A</b></sub></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/aya-fares-7482b62b6/"><img src="https://img.shields.io/badge/LinkedIn-Aya%20Fares-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:ayafares974@gmail.com"><img src="https://img.shields.io/badge/Email-ayafares974%40gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/aya-fares-7482b62b6/"><img src="https://img.shields.io/badge/LinkedIn-Aya%20Fares-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ayafares974@gmail.com"><img src="https://img.shields.io/badge/Email-ayafares974%40gmail.com-7C3AED?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://contract-ai-demo.vercel.app"><img src="https://img.shields.io/badge/Live%20demo-Contract%20AI-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Contract AI live demo" /></a>
 </p>
 
 ## About me
@@ -37,9 +36,9 @@ I'm a Computer Systems Engineering student at Birzeit University in Ramallah, Pa
 
 ## More of my work
 
-- **Embedded & hardware:** [ATmega328P register-level programming](https://github.com/AyaF2005/atmega328p-register-level-programming) · [Advanced Digital Design in Verilog](https://github.com/AyaF2005/Advanced-Digital-Design) · [6-bit signed/unsigned comparator](https://github.com/AyaF2005/Verilog-SignedUnsigned-Comparator) · [Day/night switching circuit](https://github.com/AyaF2005/Design-and-Analysis-of-a-Day-Night-Switching-Circuit)
+- **Embedded & hardware:** [ATmega328P register-level programming](https://github.com/AyaF2005/atmega328p-register-level-programming) · [Advanced Digital Design in Verilog](https://github.com/AyaF2005/Advanced-Digital-Design) · [6-bit signed/unsigned comparator](https://github.com/AyaF2005/Verilog-SignedUnsigned-Comparator) · [SystemVerilog memory verification testbench](https://github.com/AyaF2005/SystemVerilog-Memory-Verification-Testbench) · [Day/night switching circuit](https://github.com/AyaF2005/Design-and-Analysis-of-a-Day-Night-Switching-Circuit)
 - **AI & data:** [Image classification study](https://github.com/AyaF2005/Comparative-Study-of-Image-Classification-with-Decision-Tree-Naive-Bayes-and-Neural-Networks) · [Package delivery optimization (simulated annealing + GA)](https://github.com/AyaF2005/Package-Delivery-Optimization-Ai) · [UK online retail analysis](https://github.com/AyaF2005/UK_Online_Retail_Analysis_and_Promotion_Recommendation)
-- **Systems & networking:** [Socket programming](https://github.com/AyaF2005/Socket-Programming) · [CPU scheduling & deadlock recovery](https://github.com/AyaF2005/CPU-Scheduling-Deadlock-Recovery) · [Parallel word frequency](https://github.com/AyaF2005/Parallel-WordFrequency-OS) · [Symmetric crypto systems](https://github.com/AyaF2005/Symmetric-Crypto-Systems-Implementation-and-Analysi)
+- **Systems & networking:** [Socket programming](https://github.com/AyaF2005/Socket-Programming) · [CPU scheduling & deadlock recovery](https://github.com/AyaF2005/CPU-Scheduling-Deadlock-Recovery) · [Parallel word frequency](https://github.com/AyaF2005/Parallel-WordFrequency-OS) · [Symmetric crypto systems](https://github.com/AyaF2005/Symmetric-Crypto-Systems-Implementation-and-Analysis)
 - **Software:** [Cinema Management System (Flask + MySQL)](https://github.com/AyaF2005/Cinema-Management-System-CMS-) · [AVL tree & hash table word indexer in C](https://github.com/AyaF2005/AVL-Tree-and-HashTable-Word-Indexer) · [Palestine Martyrs & Injured Management System (Java OOP)](https://github.com/AyaF2005/palestine-martyrs-injured-management-system)
 
 ## Tech stack
@@ -56,4 +55,4 @@ I'm a Computer Systems Engineering student at Birzeit University in Ramallah, Pa
   <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution calendar" width="100%" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:2563EB&height=110&section=footer" alt="" width="100%" />
+<img src="./assets/footer.svg" alt="End of transmission" width="100%" />
