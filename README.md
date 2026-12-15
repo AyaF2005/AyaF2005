@@ -36,11 +36,11 @@ I'm a Computer Systems Engineering student at Birzeit University in Ramallah, Pa
 
 ## More of my work
 
-- **Embedded & hardware:** [ATmega328P register-level programming](https://github.com/AyaF2005/atmega328p-register-level-programming) · [Advanced Digital Design in Verilog](https://github.com/AyaF2005/Advanced-Digital-Design) · [6-bit signed/unsigned comparator](https://github.com/AyaF2005/Verilog-SignedUnsigned-Comparator) · [SystemVerilog memory verification testbench](https://github.com/AyaF2005/SystemVerilog-Memory-Verification-Testbench) · [Day/night switching circuit](https://github.com/AyaF2005/Design-and-Analysis-of-a-Day-Night-Switching-Circuit)
-- **AI & data:** [Image classification study](https://github.com/AyaF2005/Comparative-Study-of-Image-Classification-with-Decision-Tree-Naive-Bayes-and-Neural-Networks) · [Package delivery optimization (simulated annealing + GA)](https://github.com/AyaF2005/Package-Delivery-Optimization-Ai) · [UK online retail analysis](https://github.com/AyaF2005/UK_Online_Retail_Analysis_and_Promotion_Recommendation)
-- **Systems & networking:** [Socket programming](https://github.com/AyaF2005/Socket-Programming) · [CPU scheduling & deadlock recovery](https://github.com/AyaF2005/CPU-Scheduling-Deadlock-Recovery) · [Parallel word frequency](https://github.com/AyaF2005/Parallel-WordFrequency-OS) · [Symmetric crypto systems](https://github.com/AyaF2005/Symmetric-Crypto-Systems-Implementation-and-Analysis)
-- **Software:** [Cinema Management System (Flask + MySQL)](https://github.com/AyaF2005/Cinema-Management-System-CMS-) · [AVL tree & hash table word indexer in C](https://github.com/AyaF2005/AVL-Tree-and-HashTable-Word-Indexer) · [Palestine Martyrs & Injured Management System (Java OOP)](https://github.com/AyaF2005/palestine-martyrs-injured-management-system)
-
+- **Embedded & hardware:** 
+- **AI & data:**
+- **Systems & networking:**
+- **Software:**
+  
 ## Tech stack
 
 <p align="center">
